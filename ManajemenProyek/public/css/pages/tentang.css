@@ -1,0 +1,502 @@
+        .profil-badge {
+            position: absolute;
+            bottom: -20px;
+            right: 20px;
+            background: #0d2e25;
+            border-radius: 16px;
+            padding: 16px 20px;
+            box-shadow: 0 12px 40px rgba(0, 0, 0, .25);
+            display: flex;
+            gap: 6px;
+            align-items: center;
+            border: 1px solid rgba(255, 255, 255, .08);
+        }
+
+        .pb-unit {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-width: 36px;
+        }
+
+        .pb-unit .pb-num {
+            font-size: 20px;
+            font-weight: 700;
+            color: white;
+            line-height: 1;
+            font-family: 'Plus Jakarta Sans', monospace;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .pb-unit .pb-label {
+            font-size: 9px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, .5);
+            text-transform: uppercase;
+            letter-spacing: .04em;
+            margin-top: 3px;
+        }
+
+        .pb-unit .pb-num.accent {
+            color: white;
+        }
+
+        .pb-sep {
+            font-size: 18px;
+            font-weight: 700;
+            color: rgba(255, 255, 255, .3);
+            margin-bottom: 12px;
+            line-height: 1;
+        }
+
+        /* ── Profil section ── */
+        .profil-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .profil-img-wrap {
+            position: relative;
+        }
+
+        .profil-img-frame {
+            border-radius: var(--radius-xl);
+            overflow: visible;
+            aspect-ratio: 4/3;
+            background: var(--primary-lt);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .profil-img-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .profil-img-placeholder {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+            color: var(--primary-md);
+        }
+
+        .profil-img-placeholder svg {
+            width: 64px;
+            height: 64px;
+        }
+
+        .profil-img-placeholder span {
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        /*
+            .profil-badge {
+                position: absolute;
+                bottom: -16px;
+                right: 24px;
+                background: var(--accent);
+                color: white;
+                border-radius: 12px;
+                padding: 12px 20px;
+                box-shadow: 0 8px 24px rgba(200, 151, 58, .3);
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            } */
+
+        .profil-badge .pb-num {
+            font-size: 24px;
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .profil-badge .pb-label {
+            font-size: 12px;
+            opacity: .9;
+        }
+
+        .profil-text {}
+
+        .profil-text p {
+            font-size: 15px;
+            color: var(--text-2);
+            line-height: 1.8;
+            margin-bottom: 16px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .profil-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-top: 28px;
+        }
+
+        .ps-item {
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 16px 18px;
+        }
+
+        .ps-num {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--primary);
+            font-family: 'Playfair Display', serif;
+        }
+
+        .ps-label {
+            font-size: 12px;
+            color: var(--muted);
+            margin-top: 3px;
+        }
+
+        /* ── Visi Misi ── */
+        .visi-misi-wrap {
+            background: var(--primary);
+            border-radius: var(--radius-xl);
+            padding: 60px;
+            display: grid;
+            grid-template-columns: 1fr 1px 1fr;
+            gap: 48px;
+            align-items: start;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .visi-misi-wrap::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image:
+                repeating-linear-gradient(45deg, transparent, transparent 40px, rgba(255, 255, 255, .02) 40px, rgba(255, 255, 255, .02) 41px);
+        }
+
+        .visi-misi-divider {
+            background: rgba(255, 255, 255, .2);
+            width: 1px;
+        }
+
+        .vm-block {
+            position: relative;
+            z-index: 1;
+        }
+
+        .vm-block .vm-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, .15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+
+        .vm-block .vm-icon svg {
+            width: 24px;
+            height: 24px;
+            color: white;
+        }
+
+        .vm-block h3 {
+            font-size: 22px;
+            color: white;
+            margin-bottom: 14px;
+        }
+
+        .vm-block p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, .8);
+            line-height: 1.8;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .vm-block ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .vm-block ul li {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 14px;
+            color: rgba(255, 255, 255, .85);
+            line-height: 1.6;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .vm-block ul li::before {
+            content: '✓';
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, .2);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            font-weight: 700;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+
+        /* ── Nilai-nilai ── */
+        .nilai-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .nilai-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 28px 24px;
+            text-align: center;
+            transition: transform .2s, box-shadow .2s;
+        }
+
+        .nilai-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, .07);
+        }
+
+        .nilai-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 14px;
+            margin: 0 auto 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+        }
+
+        .nilai-card h4 {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 8px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .nilai-card p {
+            font-size: 13px;
+            color: var(--muted);
+            line-height: 1.7;
+        }
+
+        /* ── Pengurus ── */
+        .pengurus-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .pengurus-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 24px 20px;
+            text-align: center;
+            transition: transform .2s, box-shadow .2s;
+        }
+
+        .pengurus-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, .07);
+        }
+
+        .pg-avatar {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            margin: 0 auto 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: 700;
+            color: white;
+            background: var(--primary);
+        }
+
+        .pg-name {
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 4px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .pg-jabatan {
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        .pg-jabatan-badge {
+            display: inline-block;
+            margin-top: 8px;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 600;
+            background: var(--primary-lt);
+            color: var(--primary);
+        }
+
+        /* ── Timeline sejarah ── */
+        .timeline {
+            position: relative;
+            padding-left: 32px;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 7px;
+            top: 8px;
+            bottom: 8px;
+            width: 2px;
+            background: var(--border);
+        }
+
+        .tl-item {
+            position: relative;
+            margin-bottom: 32px;
+        }
+
+        .tl-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .tl-dot {
+            position: absolute;
+            left: -29px;
+            top: 6px;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: var(--primary);
+            border: 2px solid white;
+            box-shadow: 0 0 0 2px var(--primary);
+        }
+
+        .tl-year {
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 4px;
+            text-transform: uppercase;
+            letter-spacing: .06em;
+        }
+
+        .tl-title {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 6px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .tl-desc {
+            font-size: 13px;
+            color: var(--muted);
+            line-height: 1.7;
+        }
+
+        .section-shell {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 28px 40px;
+        }
+
+        .team-section {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 28px 40px;
+        }
+
+        .sejarah-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        @media (max-width: 960px) {
+            .profil-grid,
+            .sejarah-layout {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+
+            .visi-misi-wrap {
+                grid-template-columns: 1fr;
+                gap: 28px;
+                padding: 36px 28px;
+            }
+
+            .visi-misi-divider {
+                width: 100%;
+                height: 1px;
+            }
+
+            .nilai-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .profil-badge {
+                position: static;
+                max-width: 100%;
+                margin-top: 18px;
+                flex-wrap: wrap;
+                justify-content: center;
+                padding: 14px 16px;
+            }
+
+            .section-shell,
+            .team-section {
+                padding-left: 18px;
+                padding-right: 18px;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .profil-stats,
+            .nilai-grid,
+            .pengurus-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .profil-img-frame {
+                aspect-ratio: 5 / 4;
+            }
+
+            .section-shell,
+            .team-section {
+                padding-left: 12px;
+                padding-right: 12px;
+            }
+
+            .timeline {
+                padding-left: 24px;
+            }
+
+            .tl-dot {
+                left: -21px;
+            }
+        }
+    
